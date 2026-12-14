@@ -1,0 +1,22 @@
+# data (large, kept local only)
+data/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache / build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# environment / secrets
+.env
+
+# macOS / editors
+.DS_Store
+.vscode/
+.idea/

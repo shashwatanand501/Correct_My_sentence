@@ -1,0 +1,6 @@
+torch==2.2.2
+numpy<2
+pytest
+fastapi
+uvicorn
+pypdf
